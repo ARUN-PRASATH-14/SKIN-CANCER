@@ -51,7 +51,7 @@ if uploaded_file is not None:
     # -------------------------------
     # Binary Decision
     # -------------------------------
-    if score > 0.5:
+    if score > 0.3:
         result = "⚠️ CANCER DETECTED"
         st.error(result)
         cancer_status = "Cancer"
@@ -78,4 +78,5 @@ if uploaded_file is not None:
     st.write("81%")
 
     st.markdown("---")
+
     st.caption("⚠️ This tool is for educational purposes only. Consult a dermatologist for medical advice.")
